@@ -1,0 +1,20 @@
+CASEFLOW PHP
+=============
+
+Dit is de PHP-versie voor een Combell-webspace met MySQL. Node.js is niet nodig.
+
+Installatie
+1. Maak in het Combell-controlepaneel een MySQL-databank.
+2. Kopieer config.example.php naar config.php en vul host, databank, gebruiker en wachtwoord in.
+3. Zet de map public als document root. De andere mappen (src, storage, config.php) blijven buiten de publieke map, één niveau hoger.
+   Lukt dat niet, zet dan alles in de webspace en laat public de map zijn die de site opent.
+4. Open de site één keer. De tabellen en de ontwerp-accounts worden aangemaakt.
+
+Ontwerp-wachtwoord voor elke account: Test123456789
+
+HQ: Sergio Uda, Kris Lekens, Jurgen Nijssen, Esther Calabro
+Heusden-Zolder: Linsy Bruijlands
+Diest: Gert Paumen
+Mol: Ken Spooren
+
+Employee en Backoffice kunnen na 19:05 Belgische tijd niet meer inloggen. Manager, Admin en Superuser wel.
